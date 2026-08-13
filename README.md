@@ -18,8 +18,6 @@ CafèHop is a Flutter MVP designed around the cafe-hopping trend. Instead of tre
 ## 🛠️ Tech Stack
 
 * **Flutter / Dart**
-* **Material 3**
-* **Provider / ChangeNotifier**
 * Local seeded data for the MVP
 
 ## 📱 Screenshots
@@ -35,7 +33,7 @@ CafèHop is a Flutter MVP designed around the cafe-hopping trend. Instead of tre
 ## 🚀 Run Locally
 
 ```bash
-git clone [repository-url]
+git clone https://github.com/Ishagupta145/CafeHop.git
 cd cafehop
 flutter pub get
 flutter run

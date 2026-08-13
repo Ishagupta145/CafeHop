@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@dicebear/core": "^10.5.0",
+    "@dicebear/styles": "^10.4.0"
+  }
+}
